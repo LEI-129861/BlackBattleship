@@ -1,4 +1,4 @@
-package iscteiul.ista.blackbattleship.selenide;
+package iscteiul.ista.blackbattleship.us125321.pages;
 
 import com.codeborne.selenide.SelenideElement;
 import org.openqa.selenium.support.FindBy;
