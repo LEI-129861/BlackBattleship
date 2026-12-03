@@ -1,0 +1,527 @@
+2026.11.28 13:23:37 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\migue\Documents\BlackBattleship' for client Visual Studio Code 1.148.0.
+2026.11.28 13:23:37 INFO  Memory monitor started
+2026.11.28 13:23:38 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.28 13:23:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+nov. 28, 2026 1:23:40 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.11.28 13:23:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+nov. 28, 2026 1:23:40 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+2026.11.28 13:23:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:45 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java
+2026.11.28 13:23:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+nov. 28, 2026 1:23:47 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 21
+2026.11.28 13:23:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:51 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:52 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java
+2026.11.28 13:23:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:23:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:03 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java
+2026.11.28 13:24:19 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:19 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java
+2026.11.28 13:24:19 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:24:45 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:27 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java
+2026.11.28 13:25:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:30 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java
+2026.11.28 13:25:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:35 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java
+2026.11.28 13:25:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:37 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 13:25:37 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java
+2026.11.28 13:25:37 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:05 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest24Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:07 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest34Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:07 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:07 WARN  no build target for: c:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java
+2026.11.28 14:51:07 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:08 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:07 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 14:51:08 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStoryTest39Test.java. Using fallback presentation compiler.
+2026.11.28 14:53:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:53:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:53:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:53:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:53:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+nov. 28, 2026 2:53:32 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 143
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:34 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:34 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:34 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:53:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 14:57:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:57:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:57:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:57:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:57:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:57:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:57:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:57 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java
+2026.11.28 14:57:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:57:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:19 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java
+2026.11.28 14:58:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:19 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:20 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:28 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:29 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java
+2026.11.28 14:58:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:30 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:37 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:37 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:58:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:42 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java
+2026.11.28 14:58:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:45 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:54 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java
+2026.11.28 14:58:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 14:58:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:55 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java
+2026.11.28 14:58:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:58:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:02 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java
+2026.11.28 14:59:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 14:59:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:03 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java
+2026.11.28 14:59:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:04 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:04 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:04 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:09 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:09 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java
+2026.11.28 14:59:09 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:09 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:09 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:11 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:12 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:25 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java
+2026.11.28 14:59:25 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:26 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:27 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java
+2026.11.28 14:59:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:27 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:29 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:34 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:34 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:39 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:38 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:40 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java
+2026.11.28 14:59:39 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:40 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java
+2026.11.28 14:59:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:40 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java
+2026.11.28 14:59:41 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:42 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:48 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java
+2026.11.28 14:59:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:50 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 14:59:52 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:52 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java
+2026.11.28 14:59:52 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:52 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:52 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:52 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:52 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 14:59:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:00 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:00 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java
+2026.11.28 15:00:00 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:00 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:00 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:11 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:11 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:11 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:14 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java
+2026.11.28 15:00:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:14 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:16 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:16 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:18 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:19 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java
+2026.11.28 15:00:19 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:20 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:20 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:20 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java
+2026.11.28 15:00:20 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:20 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:20 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:21 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:22 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:22 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:22 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:22 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:22 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:24 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:31 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:32 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java
+2026.11.28 15:00:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:32 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:33 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:35 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:36 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:43 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:46 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:46 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:46 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:46 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:46 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:46 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:47 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:00:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:47 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:48 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:49 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:53 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:54 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:00:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:54 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:00:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:00:55 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:00:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:00:56 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:00:57 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:00:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:57 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:00:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:58 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:57 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24Test.java. Using fallback presentation compiler.
+nov. 28, 2026 3:00:59 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 688
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:59 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory24Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:00 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:00 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:00:59 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34.java. Using fallback presentation compiler.
+nov. 28, 2026 3:01:01 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 703
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:01 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34Test.java. Using fallback presentation compiler.
+nov. 28, 2026 3:01:02 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 718
+2026.11.28 15:01:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:02 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory34Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:01:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:02 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:04 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:04 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:03 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory39Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:05 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+nov. 28, 2026 3:01:06 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 755
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:06 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\src\test\java\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 WARN  no build target for: C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java
+2026.11.28 15:01:07 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:08 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:07 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:09 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:09 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:10 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:10 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\src\test\java\iscteiul\ista\blackbattleship\UserStory42Test.java. Using fallback presentation compiler.
+2026.11.28 15:01:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:01:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:01:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:01:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:01:17 INFO  no build target found for C:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+2026.11.28 15:01:21 INFO  no build target found for c:\Users\migue\Documents\BlackBattleship\UserStory24.java. Using fallback presentation compiler.
+nov. 28, 2026 3:01:49 DA TARDE org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
