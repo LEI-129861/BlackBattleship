@@ -1,74 +1,82 @@
-# Comparação da suite Selenium WebDriver com Selenide
+# Comparação das suites Selenium WebDriver e Selenide
 
 ## Documentação consultada
 
-A documentação oficial descreve o Selenide como uma ferramenta de testes construída
-por cima do Selenium WebDriver. A API central segue três passos: `open(url)`,
-selecionar/interagir com `$` ou `$$` e verificar condições com `should*`. Essas
-verificações aguardam automaticamente a condição (4 segundos por omissão); o browser
-é gerido pelo Selenide e falhas podem gerar screenshots.
+A documentação oficial descreve Selenide como uma ferramenta de automação baseada
+no Selenium WebDriver. A API simplifica a interação com a página (`open`, `$`, `$$`)
+e as verificações com `should*` aguardam automaticamente as condições. O Selenide
+também gere o ciclo de vida do WebDriver e integra-se com o Allure.
 
-Referências: [API e guia do Selenide](https://selenide.org/documentation.html) e
+Referências: [documentação Selenide](https://selenide.org/documentation.html) e
 [Selenide vs Selenium](https://selenide.org/documentation/selenide-vs-selenium.html).
 
-## Implementação
+## Cobertura
 
-A nova suite [SelenideUserStorySuiteTest.java](src/test/java/iscteiul/ista/blackbattleship/SelenideUserStorySuiteTest.java)
-reproduz os dois percursos das suites Selenium [UserStoryTest1Test.java](UserStoryTest1Test.java)
-e [UserStoryIstarTest.java](UserStoryIstarTest.java):
+Os três ficheiros Selenium IDE do projeto definem 12 histórias: `TestSuite_125321.side`,
+`TestSuite_129861.side` e `TestSuite_129886.side`. A implementação Selenide cobre-as
+em duas classes:
 
-1. Abrir a página ISTAR, navegar para People, abrir José Reis e a aba
-   «Ensino e Orientações».
-2. Abrir o perfil de Joana Martinho e abrir «Produções Científicas e Citações».
+| História | Verificação Selenide |
+|---|---|
+| US-06 | Inicia um jogo contra o robô e mostra os dois tabuleiros |
+| US-07 | Mostra os modos de jogo |
+| US-10 | Dispara na primeira célula do tabuleiro adversário |
+| US-24 | Mostra o ranking de 30 dias |
+| US-31 | Mostra as quatro categorias da loja |
+| US-34 | Mostra os preços mensal e anual do Plus |
+| US-36 | Apresenta a interface em ecrã de telemóvel |
+| US-37 | Mostra as ligações para as aplicações móveis |
+| US-38 | Mostra as secções de regras, armas e estratégia |
+| US-39 | Confirma a disponibilidade do Português no menu de idioma |
+| US-41 | Mostra as ligações de privacidade e termos |
+| US-42 | Confirma os metadados de partilha |
 
-O segundo percurso vai diretamente ao perfil de Joana no portal Ciência_Iscte porque
-o seletor `#box-7` do teste original não existe na homepage atual. A suite também
-rejeita o consentimento opcional de cookies quando o diálogo aparece. Acrescenta
-verificações de URL, usa esperas automáticas e fecha o browser após cada teste. O modo
-headless permite executar sem sessão gráfica. A dependência Selenide já existia no
-[pom.xml](pom.xml).
+As oito histórias adicionais estão em
+[SelenideUserStorySuiteTest.java](src/test/java/iscteiul/ista/blackbattleship/SelenideUserStorySuiteTest.java);
+US-07, US-36, US-37 e US-41 estão em
+[BattleshipModeTest.java](src/test/java/iscteiul/ista/blackbattleship/selenide/BattleshipModeTest.java).
+Foram também preservados os dois percursos ISTAR da suite Selenide inicial em
+[SelenideIstarSuiteTest.java](src/test/java/iscteiul/ista/blackbattleship/SelenideIstarSuiteTest.java).
+Assim, a suite executável inclui 14 testes: as 12 histórias Selenium IDE e os dois
+percursos ISTAR. O `MainPageTest` do JetBrains é uma demonstração independente, não
+faz parte destas suites nem foi convertido.
 
 ## Comparação do código
 
 | Aspeto | Selenium WebDriver | Selenide |
 |---|---|---|
-| Browser | Instancia e guarda `WebDriver`; chama `quit()` | `open()` e `closeWebDriver()`; sem campo `WebDriver` |
-| Elementos | `driver.findElement(By...)` | `$` com `By` |
-| Esperas | Nenhuma explícita na suite original | `shouldBe(clickable/visible)` aguarda a condição |
-| Source set | As duas classes na raiz não são descobertas pelo Maven | Classe em `src/test/java`, descoberta pelo Surefire |
-| Ciclo de vida | Cria e fecha um driver por teste | Abre e fecha o WebDriver gerido pelo Selenide |
+| Abrir páginas | `driver.get(url)` | `open(url)` |
+| Encontrar elementos | `driver.findElement(By...)` e `findElements` | `$` e `$$` |
+| Esperas | `WebDriverWait` explícito ou esperas próprias | `shouldBe`/`shouldHave` aguardam a condição |
+| Ciclo de vida | Criar e terminar o `WebDriver` em cada teste | WebDriver gerido pelo Selenide; `closeWebDriver()` no teardown |
+| Falhas e relatórios | Tratamento manual de screenshots e resultados | `AllureSelenide` anexa screenshots e source da página |
 
-Os testes Selenium originais têm 95 linhas físicas no total (47 + 48). A suite
-Selenide tem **86 linhas físicas**: redução de **9 linhas (9%)**, apesar de incluir
-asserções de navegação e tratamento do consentimento de cookies que não existem nos
-testes originais. A contagem inclui linhas em branco e não mede diretamente esforço
-ou robustez.
+Selenide reduz o código de infraestrutura e torna as condições esperadas mais legíveis,
+mantendo a possibilidade de usar `By` e APIs Selenium quando necessário. A execução
+também identificou e corrigiu uma declaração duplicada de `selenium-java` no
+[pom.xml](pom.xml), que fazia o Maven ignorar a dependência de compilação já declarada.
 
-## Execução
+## Executar a suite
 
 ```bash
-mvn -Dtest=SelenideUserStorySuiteTest test
+mvn -Dtest=SelenideIstarSuiteTest,SelenideUserStorySuiteTest,BattleshipModeTest test
 ```
 
-Resultado observado: **2 testes executados, 0 falhas, 0 erros** (Chrome headless,
-Selenide 7.6.0). Os testes dependem dos websites ISTAR/Ciência_Iscte e de Google
-Chrome instalado.
+Resultado validado: **14 testes executados, 0 falhas e 0 erros**, em Chrome headless.
+Os testes exigem acesso aos serviços em `papergames.io`, ISTAR/Ciência_Iscte e Chrome
+instalado.
 
 ## Relatório Allure
 
-O adaptador JUnit 5 grava os resultados em `target/allure-results`, conforme a
-configuração no [pom.xml](pom.xml). A execução desta suite gerou um relatório Allure
-2.30.0 em `target/site/allure-maven-plugin/index.html`.
-
-Para repetir pelo Maven:
+O adaptador Allure JUnit 5 e o adaptador Selenide estão declarados no
+[pom.xml](pom.xml). Os resultados ficam em `target/allure-results`; o relatório HTML
+é gerado em `target/site/allure-maven-plugin/index.html`.
 
 ```bash
-mvn clean -Dtest=SelenideUserStorySuiteTest test
+mvn clean -Dtest=SelenideIstarSuiteTest,SelenideUserStorySuiteTest,BattleshipModeTest test
 mvn allure:report
 ```
 
-Também é possível, no IntelliJ, clicar com o botão direito em `target/allure-results`
-e escolher **Allure Report: Generate**; depois, no diretório criado, escolher
-**Allure Report: Open Generated Report**. O plugin Allure TestOps Support usa o
-caminho do executável Allure Report configurado em **Settings → Tools → Allure
-TestOps**. Referência: [integração oficial com JetBrains IDEs](https://allurereport.org/docs/integrations-jetbrains/).
+No IntelliJ, também é possível gerar o relatório a partir de `target/allure-results`
+com **Allure Report: Generate** e abri-lo com **Allure Report: Open Generated Report**.
+Referência: [integração oficial com JetBrains IDEs](https://allurereport.org/docs/integrations-jetbrains/).
