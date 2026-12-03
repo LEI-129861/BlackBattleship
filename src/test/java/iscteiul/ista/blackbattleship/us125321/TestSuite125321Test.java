@@ -1,4 +1,4 @@
-package iscteiul.ista.blackbattleship.selenide;
+package iscteiul.ista.blackbattleship.us125321;
 
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.Selenide;
@@ -8,6 +8,7 @@ import io.qameta.allure.Description;
 import io.qameta.allure.Feature;
 import io.qameta.allure.Story;
 import io.qameta.allure.selenide.AllureSelenide;
+import iscteiul.ista.blackbattleship.us125321.pages.BattleshipModePage;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
@@ -21,8 +22,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * Suite Selenide das historias atribuidas: US-07, US-36, US-37 e US-41.
  */
-@Feature("Batalha Naval - elementos de interacao")
-class BattleshipModeTest {
+@Feature("TestSuite_125321 - Batalha Naval")
+class TestSuite125321Test {
     private static final String URL = "https://papergames.io/en/battleship";
 
     @BeforeAll
