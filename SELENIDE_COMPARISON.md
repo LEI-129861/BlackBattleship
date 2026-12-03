@@ -37,9 +37,10 @@ US-07, US-36, US-37 e US-41 estão em
 [BattleshipModeTest.java](src/test/java/iscteiul/ista/blackbattleship/selenide/BattleshipModeTest.java).
 Foram também preservados os dois percursos ISTAR da suite Selenide inicial em
 [SelenideIstarSuiteTest.java](src/test/java/iscteiul/ista/blackbattleship/SelenideIstarSuiteTest.java).
-Assim, a suite executável inclui 14 testes: as 12 histórias Selenium IDE e os dois
-percursos ISTAR. O `MainPageTest` do JetBrains é uma demonstração independente, não
-faz parte destas suites nem foi convertido.
+Os três testes da demonstração JetBrains também foram convertidos em
+[SelenideMainPageTest.java](src/test/java/iscteiul/ista/blackbattleship/SelenideMainPageTest.java).
+Assim, a cobertura Selenide completa inclui 17 testes: 12 histórias Selenium IDE,
+dois percursos ISTAR e três testes JetBrains.
 
 ## Comparação do código
 
@@ -59,12 +60,12 @@ também identificou e corrigiu uma declaração duplicada de `selenium-java` no
 ## Executar a suite
 
 ```bash
-mvn -Dtest=SelenideIstarSuiteTest,SelenideUserStorySuiteTest,BattleshipModeTest test
+mvn -Dtest=SelenideIstarSuiteTest,SelenideUserStorySuiteTest,BattleshipModeTest,SelenideMainPageTest test
 ```
 
-Resultado validado: **14 testes executados, 0 falhas e 0 erros**, em Chrome headless.
-Os testes exigem acesso aos serviços em `papergames.io`, ISTAR/Ciência_Iscte e Chrome
-instalado.
+Resultado validado: **17 testes executados, 0 falhas e 0 erros**, em Chrome headless.
+Os testes exigem acesso aos serviços em `papergames.io`, ISTAR/Ciência_Iscte, JetBrains
+e Chrome instalado.
 
 ## Relatório Allure
 
@@ -73,7 +74,7 @@ O adaptador Allure JUnit 5 e o adaptador Selenide estão declarados no
 é gerado em `target/site/allure-maven-plugin/index.html`.
 
 ```bash
-mvn clean -Dtest=SelenideIstarSuiteTest,SelenideUserStorySuiteTest,BattleshipModeTest test
+mvn clean -Dtest=SelenideIstarSuiteTest,SelenideUserStorySuiteTest,BattleshipModeTest,SelenideMainPageTest test
 mvn allure:report
 ```
 
