@@ -1,0 +1,57 @@
+{
+  "id": "129886-battleship-tests",
+  "version": "2.0",
+  "name": "TestSuite_129886",
+  "url": "https://papergames.io",
+  "tests": [
+    {
+      "id": "user-story-24",
+      "name": "UserStoryTest24",
+      "commands": [
+        {"id": "us24-open", "comment": "Abrir a pagina da Batalha Naval", "command": "open", "target": "/en/battleship", "targets": [], "value": ""},
+        {"id": "us24-link", "comment": "Verificar a ligacao para o RANKA", "command": "assertElementPresent", "target": "css=a[href='/en/blog/ranka']", "targets": [], "value": ""},
+        {"id": "us24-click", "comment": "Abrir a pagina RANKA", "command": "click", "target": "css=a[href='/en/blog/ranka']", "targets": [], "value": ""},
+        {"id": "us24-heading", "comment": "Aguardar o titulo RANKA", "command": "waitForElementVisible", "target": "xpath=//h1[contains(normalize-space(.), 'RANKA')]", "targets": [], "value": ""},
+        {"id": "us24-period", "comment": "Confirmar a referencia aos 30 dias", "command": "assertElementPresent", "target": "xpath=//*[contains(normalize-space(.), '30 days')]", "targets": [], "value": ""}
+      ]
+    },
+    {
+      "id": "user-story-34",
+      "name": "UserStoryTest34",
+      "commands": [
+        {"id": "us34-open", "comment": "Abrir a pagina da subscricao Plus", "command": "open", "target": "/en/pricing/plus", "targets": [], "value": ""},
+        {"id": "us34-annual", "comment": "Verificar o preco anual de 69", "command": "assertElementPresent", "target": "xpath=//*[contains(normalize-space(.), '69')]", "targets": [], "value": ""},
+        {"id": "us34-monthly", "comment": "Verificar o preco mensal de 9.95", "command": "assertElementPresent", "target": "xpath=//*[contains(normalize-space(.), '9.95')]", "targets": [], "value": ""}
+      ]
+    },
+    {
+      "id": "user-story-39",
+      "name": "UserStoryTest39",
+      "commands": [
+        {"id": "us39-open", "comment": "Abrir a pagina da Batalha Naval", "command": "open", "target": "/en/battleship", "targets": [], "value": ""},
+        {"id": "us39-pt", "comment": "Verificar a opcao Portugues no seletor de idioma", "command": "assertElementPresent", "target": "xpath=//*[self::a or self::option or self::button][contains(normalize-space(.), 'Português')]", "targets": [], "value": ""}
+      ]
+    },
+    {
+      "id": "user-story-42",
+      "name": "UserStoryTest42",
+      "commands": [
+        {"id": "us42-open", "comment": "Abrir a pagina da Batalha Naval", "command": "open", "target": "/en/battleship", "targets": [], "value": ""},
+        {"id": "us42-og", "comment": "Verificar og:title preenchido", "command": "assertAttribute", "target": "css=meta[property='og:title']@content", "targets": [], "value": "regexp:.+"},
+        {"id": "us42-desc", "comment": "Verificar meta description preenchida", "command": "assertAttribute", "target": "css=meta[name='description']@content", "targets": [], "value": "regexp:.+"}
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "suite-129886",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": ["user-story-24", "user-story-34", "user-story-39", "user-story-42"]
+    }
+  ],
+  "urls": ["https://papergames.io"],
+  "plugins": []
+}
