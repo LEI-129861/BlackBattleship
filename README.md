@@ -33,6 +33,27 @@ estão em `TestSuite_125321.side`.
 | US-37 | As ligações para Google Play e App Store estão visíveis. |
 | US-41 | As ligações para a política de privacidade e os termos estão visíveis. |
 
+### TestSuite_129861
+
+Histórias testadas pelo membro 129861:
+
+- **US-06** - Iniciar um jogo contra o robô com dois tabuleiros 10x10.
+- **US-10** - Disparar numa célula e impedir um segundo disparo na mesma célula.
+- **US-31** - Apresentar as categorias Coins, Monsters, Emojis e Boosters na loja.
+- **US-38** - Apresentar regras, armas e estratégia do Battleship.
+
+Os testes Selenide encontram-se no pacote
+`iscteiul.ista.blackbattleship.us129861`; as páginas-objeto estão no respetivo
+subpacote `pages`. A implementação usa Page Object Model, Page Factory e Allure.
+Os cenários para importação no Selenium IDE estão em `TestSuite_129861.side`.
+
+| História | Verificação automatizada |
+|----------|--------------------------|
+| US-06 | Inicia um jogo contra o robô e confirma dois tabuleiros visíveis com 100 células cada. |
+| US-10 | Dispara numa célula adversária e confirma que o estado não muda após novo clique. |
+| US-31 | A loja apresenta as quatro categorias de produtos. |
+| US-38 | As secções Rules, Weapons e Strategy e conselhos de estratégia estão presentes. |
+
 ## Executar os testes
 
 Requisitos: JDK 23 ou superior compatível com o nível de compilação definido no
@@ -50,6 +71,12 @@ Para executar apenas os testes Selenide:
 .\mvnw.cmd test -Dtest=BattleshipModeTest
 ```
 
+Para executar apenas a suite do membro 129861:
+
+```powershell
+.\mvnw.cmd test -Dtest=TestSuite129861Test
+```
+
 Os resultados Allure são escritos em `target/allure-results`. Para gerar o
 relatório configurado no projeto:
 
@@ -59,3 +86,5 @@ relatório configurado no projeto:
 
 O relatório HTML incluído na entrega está em
 `reports/TestSuite_125321_20261127-1551/`.
+O relatório Allure da suite Selenide 129861 está em
+`reports/TestSuite_129861_Selenide_20261204-154647/`.
